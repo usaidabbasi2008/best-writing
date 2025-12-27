@@ -1,0 +1,153 @@
+* {
+    margin: 0%;
+    padding: 0cap;
+}
+
+.nave {
+    width: 100%;
+    height: 10vh;
+    background-color: rgb(26, 86, 85);
+    box-shadow: 10px 10px 5px lightblue;
+}
+
+.header {
+    display: inline-block;
+    color: aliceblue;
+
+
+
+
+
+}
+
+a {
+    color: aliceblue;
+    text-decoration: none;
+    margin-left: 5%;
+
+
+
+
+
+
+
+}
+
+button {
+    position: relative;
+    left: 50%;
+    margin: 10px;
+
+    /* background-color: aliceblue; */
+    padding: 15px;
+
+    border-radius: 20px;
+    border: 2px solid aliceblue;
+    ;
+}
+
+.login {
+    position: relative;
+    left: 50%;
+    margin: 10px;
+   color: white;
+    padding: 15px;
+    border-radius: 20px;
+   background: none;
+    
+}
+
+a:hover {
+    color: white;
+    background-color: black;
+    border: 2px solid black;
+    border-radius: 10px;
+    padding: 5px;
+
+}
+
+button:hover {
+    color: white;
+    background-color: blue;
+    border: 2px solid blue;
+    border-radius: 20px;
+    padding: 15px;
+
+}
+
+.content {
+    text-align: center;
+    margin-top: 20%;
+    font-size: x-large;
+    text-transform: uppercase;
+
+}
+
+p {
+    text-align: center;
+    padding: 20px;
+
+}
+
+#one {
+    background-color: rgb(26, 86, 85);
+    color: aliceblue;
+    padding: 20px;
+    font-weight: 600;
+    text-align: center;
+    position: relative;
+    left: 45%;
+
+}
+
+#picone {
+    height: 70px;
+    width: 70px;
+    background-color: blue;
+    border-radius: 50%;
+    position: relative;
+    bottom: 400px;
+    left: 20%;
+    background-image: url(img/img5.jpg);
+    background-size: cover;
+
+}
+
+#pictwo {
+    height: 70px;
+    width: 70px;
+    background-color: aqua;
+    border-radius: 50%;
+    position: relative;
+    bottom: 150px;
+    left: 30px;
+    background-image: url(img/pic4.jfif);
+    background-size: cover;
+}
+
+#picthree {
+    height: 70px;
+    width: 70px;
+    background-color: aqua;
+    border-radius: 50%;
+    position: relative;
+    bottom: 170px;
+    left: 1400px;
+    background-image: url(img/img1.jfif);
+    background-size: cover;
+
+
+}
+
+#picfour {
+    height: 70px;
+    width: 70px;
+    background-color: rgb(204, 129, 38);
+    border-radius: 50%;
+    position: relative;
+    bottom: 500px;
+    left: 1400px;
+    background-image: url(img/pic3.jfif);
+    background-size: cover;
+
+}
